@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm Alisha Kemmerlin
 
-<!--
-**AlishaKemmerlin/AlishaKemmerlin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a beginner coder from South Carolina, blending creativity and tech—crochet hooks in one hand, keyboard in the other. I’m a student at Maestro College, learning Python and web design, while also building warm, welcoming online spaces for my church and community.
+Currently learning Git, building small projects, exploring VS Code, and growing my developer toolkit one step at a time.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 What I Bring
+- Customer service & admin support (retail, healthcare, food service)
+- Microsoft Office, POS systems, and remote communication tools
+- WordPress + Elementor site building
+- SEO optimization and internal linking
+- 50 WPM typing and strong organizational skills
+
+---
+
+## 🧵 Projects
+- **Contacts Demo** – A simple app to store and display contact info
+- **Journal App** -- A simple app to record your feelings and what you learned today.
+- **Church Website** – Designed a warm, welcoming gallery using WordPress and Elementor
+- More coming soon as I learn and grow!
+
+---
+
+## 🎯 Goals
+- Land a remote role in customer service, data entry, or admin support
+- Build more coding projects (maybe a crochet pattern generator someday!)
+- Keep learning Python, JavaScript, and web development
+
+---
+
+## 📫 Let’s Connect
+- Email: kemmerlinari@gmail.com 
+- Blog: [CodeInTheHook](https://codeinthehook.blogspot.com)
